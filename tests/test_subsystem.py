@@ -120,8 +120,8 @@ ms.addBody(0, np.zeros(6), m=1e6, v=1e3, rM=100, AWP=1e3)
 for i, angle in enumerate(angles):
 
     # create end Points for the line
-    ms.addPoint(1, [rAnchor*np.cos(angle), rAnchor*np.sin(angle), -depth])   # create anchor point (type 0, fixed)
-    ms.addPoint(1, [  rFair*np.cos(angle),   rFair*np.sin(angle),  zFair])   # create fairlead point (type 0, fixed)
+    ms.addPoint(1, [rAnchor*np.cos(angle), rAnchor*np.sin(angle), -depth])   # create anchor point (type 1, fixed)
+    ms.addPoint(1, [  rFair*np.cos(angle),   rFair*np.sin(angle),  zFair])   # create fairlead point (type 1, fixed)
     
     # attach the fairlead Point to the Body (so it's fixed to the Body rather than the ground)
     ms.bodyList[0].attachPoint(2*i+2, [rFair*np.cos(angle), rFair*np.sin(angle), zFair]) 
@@ -142,8 +142,8 @@ ts = ['one', 'two']
 ss.makeGeneric(lengths=ls, types=ts)
 
 # add points that the subSystem will attach to...
-ms.addPoint(1, [-rAnchor, 100, -depth])   # Point 5 - create anchor point (type 0, fixed)
-ms.addPoint(1, [ -rFair ,   0,  zFair])   # Point 6 - create fairlead point (type 0, fixed)
+ms.addPoint(1, [-rAnchor, 100, -depth])   # Point 5 - create anchor point (type 1, fixed)
+ms.addPoint(1, [ -rFair ,   0,  zFair])   # Point 6 - create fairlead point (type 1, fixed)
 ms.bodyList[0].attachPoint(6, [-rFair, 0, zFair])  # attach the fairlead Point to the Body 
 
 # string the Subsystem between the two points!
