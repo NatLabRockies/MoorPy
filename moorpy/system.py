@@ -1225,10 +1225,10 @@ class System():
                                 else:
                                     point_pos = body.rPointRel[body.attachedP.index(attached_Point)]   # get point position in the body reference frame
                     
-                elif point.type == 0:           # point is coupled externally (con, free)
+                elif point.type == 0:           # point is free to move
                     point_type = 'Connect'
                         
-                elif point.type == -1:          # point is free to move (fair, ves)
+                elif point.type == -1:          # point is coupled externally
                     point_type = 'Vessel'
                 
                 L.append("{:<4d} {:9} {:8.2f} {:8.2f} {:8.2f} {:9.2f} {:6.2f} {:6.2f} {:6.2f} {:6.2f} {:6.2f} {:6.2f}".format(
@@ -1527,10 +1527,10 @@ class System():
                                     point_type = "Body" + str(body.number)
                                     point_pos = body.rPointRel[body.attachedP.index(attached_Point)]   # get point position in the body reference frame
                         
-                    elif point.type == 0:           # point is coupled externally (con, free)
+                    elif point.type == 0:           # point is free to move
                         point_type = 'Free'
                             
-                    elif point.type == -1:          # point is free to move (fair, ves)
+                    elif point.type == -1:          # point is coupled externally
                         point_type = 'Coupled'
                     
                     f = point.getForces(lines_only = True, xyz = True)
@@ -1565,10 +1565,10 @@ class System():
                                     else:
                                         point_pos = body.rPointRel[body.attachedP.index(attached_Point)]   # get point position in the body reference frame
                         
-                    elif point.type == 0:           # point is coupled externally (con, free)
+                    elif point.type == 0:           # point is free to move
                         point_type = 'Free'
                             
-                    elif point.type == -1:          # point is free to move (fair, ves)
+                    elif point.type == -1:          # point is coupled externally
                         point_type = 'Coupled'
                     
                     L.append("{:<4d} {:9} {:8.2f} {:8.2f} {:8.2f} {:9.2f} {:6.2f} {:6.2f} {:6.2f}".format(
