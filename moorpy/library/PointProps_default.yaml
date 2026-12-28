@@ -138,27 +138,27 @@ ConnectProps:
 
   shackle    :     
     FOS       :  6            # the factor of safety between WLL and MBL
-    cost_MBL1 :  0.23e-3      # cost per MBL [2024$/k]
+    cost_MBL1 :  0.23e-3      # cost per MBL [2024$/N]
 
   connector  :  
     FOS       :  6            # the factor of safety between WLL and MBL. NEED TO DOUBLE CHECK
-    cost_MBL1 :  0.18e-3      # cost per MBL [2024$/k]
+    cost_MBL1 :  0.18e-3      # cost per MBL [2024$/N]
 
   swivel     :  
     FOS       :  5            # the factor of safety between WLL and MBL. NEED TO DOUBLE CHECK
-    cost_MBL1 :  0.91e-3      # cost per MBL [2024$/k]
+    cost_MBL1 :  0.91e-3      # cost per MBL [2024$/N]
 
   triplate   :   
     FOS       :  5            # the factor of safety between WLL and MBL
-    cost_MBL1 :  0.41e-3      # cost per MBL [2024$/k]
+    cost_MBL1 :  0.41e-3      # cost per MBL [2024$/N]
 
   h-link     :  # not in OMAE2025-156384 because only 4 data points
     FOS       :  4            # the factor of safety between WLL and MBL per (https://www.irizarforge.com/en/products/other-connectors/h-link)
-    cost_MBL1 :  22e-3        # cost per MBL [2024$/k]
+    cost_MBL1 :  22e-3        # cost per MBL [2024$/N]
 
   misc       :     
     FOS       :  5            # the factor of safety between WLL and MBL
-    cost_MBL1 :  0.20e-3      # cost per MBL [2024$/k]
+    cost_MBL1 :  0.20e-3      # cost per MBL [2024$/N]
 
 DesignProps: # These are data structures that hold information of what is in a point. Any point can have any number of Acnhor, Buoy, and Connection types as described in the respective props section. 
 
