@@ -260,7 +260,7 @@ def getAnchorMass( uhc_mode = True, fx=0, fz=0, mass_int=0, anchor="drag-embedme
 
 
     # Define anchor type
-    if anchor == "drag-embedment":
+    if anchor == "drag-embedment" or anchor == "dea":  # 'dea' is the AnchorProps key
        
         # Define soil type (coefficients are from Vryhof for Stevpris MK6)
         if soil_type == 'soft clay':
